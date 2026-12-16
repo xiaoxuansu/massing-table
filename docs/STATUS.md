@@ -21,6 +21,7 @@ Pull a tower up; the part over the height limit turns red. Switch scheme: a seco
 ## Done
 
 - Scaffold builds (see Build in README).
+- Added to the PICO Space portal (2026-12-16); repo public; `scripts/emulator-run.sh` does build, install, launch, screenshot.
 
 ## Next
 
