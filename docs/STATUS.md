@@ -1,0 +1,34 @@
+# STATUS
+
+Single source of truth for this project. Newest entry first.
+
+## Decision log
+
+- 2026-12-16 Project created from the PICO `volumetric` template (Spatial SDK 6.3.4). Direction fixed after three consult rounds (Claude, Codex, Gemini; notes in `pico-space-program/docs/consult-*.md`): tabletop building-massing negotiation tool, with an agent-proposal loop borrowed from the 2026 personal-agent trend (proposal → metric change → violation turns red → fix).
+
+## Scope, v1 (3 weeks)
+
+- One fictional site on the coffee table, volumetric bounded space.
+- Three parameters per building: footprint, height, setback. Three rules: max height, min setback, max floor-area ratio.
+- Two scheme slots side by side, metrics attached to the geometry, undo.
+- Agent proposal loop with pre-authored proposals (model-backed only if cheap and stable).
+- Out: real zoning codes, BIM/IFC import, sun studies, generative design, networking.
+
+## Hero clip (first 10 s of the video)
+
+Pull a tower up; the part over the height limit turns red. Switch scheme: a second massing appears beside it, its metrics floating off the building. "Keep the daylight, gain the area."
+
+## Done
+
+- Scaffold builds (see Build in README).
+
+## Next
+
+1. Research + locked references (locked-reference-build workflow): tabletop MR references, architectural model aesthetics, Spatial UI patterns.
+2. Build tools: screenshot fixture via pico-cli capture, metric validator.
+3. Builder/critic rounds.
+
+## Deadlines
+
+- Internal: submittable build by 2027-01-10.
+- Hackathon: 2027-02-01 12:00 PT.
