@@ -33,3 +33,14 @@ Pull a tower up; the part over the height limit turns red. Switch scheme: a seco
 
 - Internal: submittable build by 2027-01-10.
 - Hackathon: 2027-02-01 12:00 PT.
+
+## 2026-12-17 — first functional slice (portal asked for a change)
+
+Portal reviewer marked the repo "still the starter template". Added the smallest real slice, direction still open:
+
+- `model/`: Site (Harbor Block 12, 40x30 m, 24 m limit, 3 m setback, FAR 2.5), MassingParams, MassingEvaluator (footprint, floors, GFA, FAR, three rules), ProposalEngine (rule-based advisor), MassingState (Compose state, two scheme slots).
+- `scene/`: MassingScene builds the volume: site plate, setback plate, massing block (colour flips on rule failure), four max-height posts, one directional light. SceneLayout fits the site into the SpatialView.
+- `ui/ControlPanel`: three sliders, rule checklist, metrics, Save/Load A/B, Ask advisor / Apply.
+- Tests: 10 unit tests on evaluator and advisor pass. `assembleDebug` passes. Not yet re-run on the emulator after this change.
+
+Scope is deliberately frozen here until the project direction is confirmed.
